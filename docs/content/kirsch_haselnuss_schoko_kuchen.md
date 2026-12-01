@@ -28,7 +28,7 @@ lastUpdated: true
 1. Sauerkirschen abgießen und auf zurückgebliebene Kerne untersuchen
 1. Springform mit Backpapier auslegen und die Ränder einfetten
 1. Backofen auf 175° C vorheizen
-1. Mehl mit Backpulver mischen
+1. Mehl, Haselnüsse und Backpulver vermischen
 1. Butter und Zucker schaumig schlagen
 1. Eier und Mehlmischung nach und nach unterrühren
 1. Nüsse und Schokolade unterheben
