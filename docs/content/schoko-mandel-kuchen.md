@@ -1,3 +1,13 @@
+---
+title: "Schoko-Mandel-Kuchen"
+description: "schokoladiger nicht zu süßer Kuchen"
+tags:
+  - Schokolade
+  - Mandeln
+  - glutenfrei
+hasImages: false
+lastUpdated: true
+---
 # Schoko-Mandel-Kuchen
 
 [Originalrezept bei Essen & Trinken](https://www.essen-und-trinken.de/rezepte/schoko-mandel-kuchen-einfach-aber-alles-andere-als-langweilig-14118206.html)
